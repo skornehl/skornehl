@@ -14,6 +14,10 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
 </p>
 
+<p align="center">
+  <a href="https://buymeacoffee.com/skornehl"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-yellow?logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee"></a>
+</p>
+
 ---
 
 ### 🏠 What I'm currently building
@@ -44,3 +48,7 @@ only half of one, I build the missing piece and publish it via HACS.
 ### 🤝 Get in touch
 
 Found a bug in one of my integrations? Please open an issue in the repo. Pull requests are always welcome.
+
+### ☕ Support
+
+If my projects save you time, you can [buy me a coffee](https://buymeacoffee.com/skornehl).
